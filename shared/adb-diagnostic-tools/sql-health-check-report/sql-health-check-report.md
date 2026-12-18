@@ -166,7 +166,7 @@ Record the plan hash value and any access paths, predicates, or optimizer notes 
 
 3. Open the generated HTML file and confirm that the report header contains the same SQL_ID that you recorded in Task 2.
 
-> **Note:** If the report is empty or shows a different SQL_ID, confirm the SQL_ID and child cursor, rerun the tagged workload, and run the script again.
+> **Note:** If the report is empty or shows a different `SQL_ID`, confirm the `SQL_ID` and child cursor, rerun the tagged workload, and run the script again.
 
 ## Task 4: Review and Package the Evidence
 
