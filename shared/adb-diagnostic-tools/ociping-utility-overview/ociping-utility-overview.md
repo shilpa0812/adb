@@ -39,7 +39,7 @@ The demonstration is provided as an overview. Commands and connection values sho
 
 ## Utility Access
 
-Download the RWP*Load Simulator package for the client operating system and architecture from the [RWP*Load Simulator releases page](https://github.com/oracle/rwloadsim/releases). The demonstration uses a Linux client.
+Download the RWP\*Load Simulator package for the client operating system and architecture from the [RWP\*Load Simulator releases page](https://github.com/oracle/rwloadsim/releases). The demonstration uses a Linux client.
 
 ## Command Line Example
 
